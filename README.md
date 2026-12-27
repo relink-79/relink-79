@@ -1,60 +1,44 @@
-# 😃 About Me
+# 황지환 · Jihwan Hwang
 
-Hi, I'm Relink-79, ai developer from Korea. Welcome !
+**한국어** | [English](./README.en.md)
 
-\- 🏫 I am currently studying at Hansung university, Big data track & AI track (2024~)  
-\- 🤫 I am studied at Samyuk university, Division of AI Convergence Engineering (2022~2023)  
-\- 🌍 I'm learning about ai, llm
+**AI Engineering · Computer Vision · Data Analysis**
 
-## 🏆 About my Award
-\- 2021 the 30th ADsP (30회 ADsP)  
-\- 2022 Environmental Data Uitilization Idea contest Excellence Award ,Minister of Environment Award (2022 환경데이터 활용 아이디어 공모전 환경부 장관상 우수상)  
-\- 2025 NVIDIA-Certified Associate: Generative AI LLMs (nvidia 생성형&llm 자격증)  
-  
-## 🛠️ About my Workshop  
-\- 2025 The 2nd vLLM Hands-on Workshop with Rebellions & SqueezeBits (Rebellion회사 NPU 워크샵)
-  
-## 💻 About my project    
-\- 2025 LLm-tuned blog post generator based on user-authored blog content  
-\- 2025 WindRoad  
-\- 2025 QWEN3 inference service utilizing the vllm-gfx906 with Radeon Mi50, relink79.com  
-\- 2025 emotlinker  (with Qwen3 finetunning awq)  
+[Website](https://relink79.link) · [Hugging Face](https://huggingface.co/aniris) · [기술 블로그](https://velog.io/@re_link79) · [GitHub](https://github.com/relink-79)
 
-## 📄 About my small project  
-\- 2024 media pipe based Rhythm game  
-\- 2024 Vision-based autonomous driving with Raspberry Pi(Industry Collaboration Project)  
-\- 2024 trashlyzer   
-\- 2025 stock data analysis prediction  
+## 연구·경력
 
-## 👩🏻‍💻 About my Activity
-\- 2021 Samyuk Likelion at samyuk(삼육 멋쟁이사자 동아리)  
-\- 2022 GDSC,google Developer student clubs  
-   
-## 📚 About my study  
-\- 2022 data analyst study  
-\- 2022 data analyst thesis study  
-\- 2025 AI study  
+- 2025.11–2026.01 · **㈜토모도모 위탁연구원** · 군집 기반 개인정보 합성 데이터 생성 및 품질 평가 연구
+- 2024.06 · 개인정보 검수 아르바이트 · 보이스피싱 통화 데이터 내 개인정보 검수
 
+## 수상·대회
 
-## 👨‍💻 git Stats
+- 2022.11 · **환경부장관상(우수상)** · 환경데이터 분석·활용 공모전 아이디어 부문
+  - 환경 데이터와 머신러닝을 활용한 공공기관 에너지 진단 개선안
+- 2025.09 · 스마트 해운물류 × AI 미션 챌린지 · 73위 / 493 (상위 14.8%)
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=relink-79)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=relink-79)
+## 학력
 
-## ✨ how to contact
-\- Gmail : jhh333210@gmail.com
+- 2024–현재 · 한성대학교 빅데이터·인공지능 트랙
+- 2022–2023 · 삼육대학교 AI융합학부
 
-## 📷my blog
-\- link : https://velog.io/@re_link79/posts
+## 자격증
 
-## my sites
-\- huggingface : https://huggingface.co/aniris  
+- 2025.11 · NVIDIA-Certified Associate: Generative AI and LLMs
+- 2021 · 데이터분석 준전문가(ADsP) 제30회
 
-<p>
-Language :   
-<img alt="Python" src ="https://img.shields.io/badge/Python-3776AB.svg?&style=plastic&logo=Python&logoColor=white"/>
-<img alt="django" src ="https://img.shields.io/badge/django-092E20.svg?&style=plastic&logo=django&logoColor=white"/>
-<img alt="AWS" src ="https://img.shields.io/badge/AWS-FF9900.svg?&style=plastic&logo=amazonwebservices&logoColor=white"/>
-<img alt="C" src ="https://img.shields.io/badge/C-A8B9CC.svg?&style=plastic&logo=C&logoColor=white"/>
-</p>
+## 프로젝트
 
+- 2026 · [도서관 장서점검 로봇](https://github.com/relink-79/barcode_detection) · Jetson 바코드 판독 및 실시간 장서 대조
+- 2025 · [Qwen3-14B](https://github.com/relink-79/aniris-Qwen3-14b-tunetunning_AWQ) · 한국어 존댓말 미세 조정 및 [AWQ 양자화 모델](https://huggingface.co/aniris/Qwen3-14b-tunetunning_AWQ) 공개
+- 2025 · AMD Instinct MI50 · ROCm 및 vLLM 기반 추론 서버 구축
+- 2025 · [EmotLink](https://github.com/relink-79/EmotLink) · 대화형 감정 일기 서비스
+- 2025 · [Wind Road](https://github.com/relink-79/TravelAIPlatform-capstone-) · AWS 기반 AI 여행 일정 생성 서비스 · [시연](https://youtu.be/RzQJm9uAX0c)
+- 2024 · [AI Rhythm Game](https://github.com/relink-79/AI_RhythmGame) · MediaPipe 손가락 인식 리듬 게임
+- 2024 · Raspberry Pi 기반 비전 자율주행 산학협력 프로젝트
+
+## 활동
+
+- 2025 · 제2회 vLLM Hands-on Workshop with Rebellions & SqueezeBits
+- 2022 · Google Developer Student Clubs
+- 2021 · 삼육대학교 멋쟁이사자처럼
