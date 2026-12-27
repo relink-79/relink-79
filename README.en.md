@@ -8,12 +8,12 @@
 
 ## Research & Experience
 
-- Nov 2025–Jan 2026 · **Contract Researcher, Tomodomo Co., Ltd.** · Research on cluster-based synthetic personal data generation and quality evaluation
+- Nov 2025–Jan 2026 · Contract Researcher, Tomodomo Co., Ltd. · Research on cluster-based synthetic personal data generation and quality evaluation
 - Jun 2024 · Part-time Personal Data Reviewer · Reviewed personal information in voice phishing call data
 
 ## Awards & Competitions
 
-- Nov 2022 · **Minister of Environment Award (Excellence Award)** · Idea category, Environmental Data Analysis and Utilization Competition
+- Nov 2022 · Minister of Environment Award (Excellence Award) · Idea category, Environmental Data Analysis and Utilization Competition
   - Proposed improvements to energy audits for public institutions using environmental data and machine learning
 - Sep 2025 · Smart Shipping & Logistics × AI Mission Challenge · 73rd out of 493 (top 14.8%)
 
