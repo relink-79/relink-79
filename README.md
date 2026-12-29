@@ -4,7 +4,7 @@
 
 **AI Engineering · Computer Vision · Data Analysis**
 
-[포트폴리오]([https://relink79.link](https://github.com/relink-79/portfolio/blob/main/%ED%99%A9%EC%A7%80%ED%99%98_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf)) · [llm Website](https://relink79.link) · [Hugging Face](https://huggingface.co/aniris) · [기술 블로그](https://velog.io/@re_link79) · [GitHub](https://github.com/relink-79)
+[포트폴리오](https://github.com/relink-79/portfolio/blob/main/%ED%99%A9%EC%A7%80%ED%99%98_%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4.pdf) · [llm Website](https://relink79.link) · [Hugging Face](https://huggingface.co/aniris) · [기술 블로그](https://velog.io/@re_link79) · [GitHub](https://github.com/relink-79)
 
 ## 연구·경력
 
