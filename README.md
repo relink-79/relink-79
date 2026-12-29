@@ -26,6 +26,7 @@
 
 - 2025.11 · NVIDIA-Certified Associate: Generative AI and LLMs
 - 2021 · 데이터분석 준전문가(ADsP) 제30회
+- 2026 · 빅데이터 분석기사 필기
 
 ## 프로젝트
 
